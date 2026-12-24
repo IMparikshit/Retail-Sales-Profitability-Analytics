@@ -76,7 +76,7 @@ Dashboard features:
 
 **Run locally:** Download this repository, keep the `Clean_data/clean_data.xlsx` path unchanged, and open `dashboard/index.html` in a modern browser with internet access. The page uses SheetJS and Chart.js from public CDNs.
 
-**Publish with GitHub Pages:** In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and the repository root (`/`), then save. For this setup, move or copy `dashboard/index.html` to the repository root as `index.html` before publishing, or configure a workflow that deploys the `dashboard` folder. GitHub Pages publishing is not enabled automatically by this file commit.
+**Publish with GitHub Pages:** The root `index.html` already forwards visitors to the dashboard. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and the repository root (`/`), then save. After GitHub finishes publishing, the site should be available at `https://imparikshit.github.io/Retail-Sales-Profitability-Analytics/`. Publishing is not enabled automatically by these file commits.
 
 ---
 
