@@ -65,10 +65,26 @@ The workbook (`Retail_sales_Analytics.xlsx`) is organized into **6 structured sh
 
 ---
 
+## 🌐 Interactive Web Dashboard
+
+A browser-based dashboard is available in [`dashboard/index.html`](dashboard/index.html). It loads the cleaned Excel workbook directly from this repository and provides live client-side filtering for **Region**, **Category**, **Customer Segment**, and **Ship Mode**.
+
+Dashboard features:
+* KPI cards for Sales, Profit, Profit Margin, Units Sold, and filtered Records.
+* Interactive charts for Category, Region, Sub-Category, Customer Segment, and Discount profitability.
+* Download of the currently filtered records as a CSV file.
+
+**Run locally:** Download this repository, keep the `Clean_data/clean_data.xlsx` path unchanged, and open `dashboard/index.html` in a modern browser with internet access. The page uses SheetJS and Chart.js from public CDNs.
+
+**Publish with GitHub Pages:** In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and the repository root (`/`), then save. For this setup, move or copy `dashboard/index.html` to the repository root as `index.html` before publishing, or configure a workflow that deploys the `dashboard` folder. GitHub Pages publishing is not enabled automatically by this file commit.
+
+---
+
 ## 📂 Repository Contents
 
 * `Retail_sales_Analytics.xlsx` — Complete 6-sheet Excel workbook with cleaned table (`salesdata`), 7 PivotTables, KPI cards, and interactive dashboards.
 * `Retail_Sales_Analytics_Presentation.pptx` — 11-slide executive presentation summarizing methodology, visuals, and business recommendations.
+* `dashboard/index.html` — Browser-based interactive dashboard.
 
 ---
 
